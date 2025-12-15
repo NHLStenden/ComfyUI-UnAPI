@@ -1,0 +1,4 @@
+
+# Example dependencies for your project
+# Add actual dependencies as required
+argparse
